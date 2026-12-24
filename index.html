@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EatIn — Point of Sale</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-name">Eat<span>In</span></div>
+        <div class="brand-sub">POINT OF SALE</div>
+      </div>
+      <div class="divider"></div>
+      <div class="nav-label">CATEGORIES</div>
+      <nav class="nav-list" id="nav-list"></nav>
+      <div class="sidebar-footer">
+        <button class="cart-chip" id="cart-btn">
+          <span>Cart</span>
+          <span class="cart-badge" id="cart-badge">0</span>
+        </button>
+        <button class="settings-btn" id="settings-btn">Settings</button>
+      </div>
+    </aside>
+
+    <main class="main" id="main"></main>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
